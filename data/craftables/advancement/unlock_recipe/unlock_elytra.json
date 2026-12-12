@@ -1,0 +1,15 @@
+{
+    "criteria": {
+        "unlock_elytra": {
+            "trigger": "changed_dimension",
+            "conditions": {
+                "to": "minecraft:the_end"
+            }
+        }   
+    },
+    "rewards": {
+        "recipes": [
+            "craftables:elytra"
+        ]
+    }
+}

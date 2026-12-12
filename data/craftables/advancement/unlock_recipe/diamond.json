@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "get_iron_ingot": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:diamond"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": ["craftables:diamond_horse_armor", "craftables:diamond_ore"]
+    }
+}

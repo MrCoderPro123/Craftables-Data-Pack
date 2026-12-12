@@ -1,0 +1,15 @@
+{
+  "type": "crafting_shaped",
+  "pattern": [
+    "XXX",
+    "XYX",
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:stone",
+    "Y": "minecraft:coal"
+  },
+  "result": {
+    "id": "minecraft:coal_ore"
+  }
+}

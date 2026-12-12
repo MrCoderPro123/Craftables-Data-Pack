@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:vine",
+    "minecraft:glowstone_dust"
+  ],
+  "result": {
+    "id": "minecraft:glow_lichen"
+  }
+}

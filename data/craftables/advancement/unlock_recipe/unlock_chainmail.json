@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "get_chain": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:chain"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": ["craftables:chainmail_boots", "craftables:chainmail_chestplate", "craftables:chainmail_helmet", "craftables:chainmail_leggings"]
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "X X",
+        "XYX",
+        "XZX"
+    ],
+    "key": {
+        "X": "minecraft:copper_ingot",
+        "Y": "minecraft:stick",
+        "Z": "minecraft:redstone"
+    },
+    "result": {
+        "id": "minecraft:powered_rail"
+    }
+}

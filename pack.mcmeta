@@ -1,0 +1,8 @@
+{
+    "pack": {
+        "min_format": [107,1],
+        "max_format": [129,0],
+        "pack_format": 129,
+        "description": "A pack that makes §4Uncraftable §rthings §2Craftable! §rVersion 1.16-26.4"
+    }
+}

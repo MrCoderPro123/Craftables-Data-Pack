@@ -1,0 +1,8 @@
+{
+    "type": "stonecutting",
+    "ingredient": "minecraft:acacia_planks",
+    "result": {
+        "id": "minecraft:acacia_chest_boat",
+        "count": 1
+    }
+}

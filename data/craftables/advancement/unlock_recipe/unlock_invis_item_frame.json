@@ -1,0 +1,15 @@
+{
+    "criteria": {
+        "get_item_frame": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [{
+                    "items": "minecraft:item_frame"
+                }]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": ["craftables:item_frame"]
+    }
+}

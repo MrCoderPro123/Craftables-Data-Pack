@@ -1,0 +1,14 @@
+{
+    "type": "crafting_shapeless",
+    "ingredients": ["minecraft:glow_item_frame", "minecraft:fermented_spider_eye"],
+    "result": {
+        "id": "minecraft:glow_item_frame",
+        "components": {
+            "entity_data": {
+                "id": "minecraft:glow_item_frame",
+                "Invisible": true
+            },
+            "custom_name": "§7Invisible Glow Item Frame"
+        }
+    }
+}

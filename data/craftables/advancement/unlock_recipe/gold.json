@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "get_iron_ingot": {
+            "trigger": "inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:gold_ingot"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "recipes": ["craftables:golden_horse_armor", "craftables:gold_ore"]
+    }
+}

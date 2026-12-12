@@ -1,0 +1,17 @@
+{
+    "type": "crafting_shaped",
+    "key": {
+        "X": "minecraft:stick",
+        "Y": "minecraft:smooth_stone_slab"
+    },
+    "pattern": ["XXX"," X ", "XYX"],
+    "result": {
+        "id": "minecraft:armor_stand",
+        "components": {
+            "entity_data": {
+                "id": "minecraft:armor_stand",
+                "ShowArms": true
+            }
+        }
+    }
+}
